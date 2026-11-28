@@ -3,9 +3,9 @@ environment:
 executables:
   shell_completion_generator
 package:completion/completion.dart:
-  completionCommandName (static const getter: String)
+  completionCommandName (static const getter: String = 'completion')
   generateCompletionScript (function: String Function(List<String>, {required Shell shell}))
-  tryArgsCompletion (function: ArgResults? Function(List<String>, ArgParser, {bool includeHidden, deprecated bool? logFile}))
+  tryArgsCompletion (function: ArgResults? Function(List<String>, ArgParser, {bool includeHidden = false, deprecated bool? logFile}))
   tryCompletion (function: int? Function(List<String>, List<String> Function(List<String>, String, int), {deprecated bool? logFile}))
   Shell (enum):
     bash (enum constant: Shell)
@@ -21,7 +21,7 @@ dart:core:
   String (referenced)
   bool (referenced)
   int (referenced)
-package:args/src/arg_parser.dart:
+package:args/src/arg_parser.dart (^2.0.0):
   ArgParser (referenced)
-package:args/src/arg_results.dart:
+package:args/src/arg_results.dart (^2.0.0):
   ArgResults (referenced)
